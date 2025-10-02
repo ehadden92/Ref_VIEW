@@ -1,13 +1,17 @@
 # Ref_VIEW
 
-The Ref_VIEW suite is under construction and will include applications that help neutron reflectivity experimenters plan experiments and explore data.
+**Ref_VIEW** is a growing suite of small, focused tools for neutron reflectivity (NR) experimenters.  
+The suite aims to help plan experiments and explore/compare reflectivity data quickly and reliably.
 
-## Download
+## Apps in the suite
+- **Ref_VIEW Comparator** — compare and overlay multiple NR data files with flexible plotting modes.  
+  👉 Download here: https://github.com/ehadden92/Ref_VIEW-Comparator/releases
 
-Go to **Releases** (right sidebar or https://github.com/ehadden92/Ref_VIEW/releases) and download the latest ZIP for your platform.
+## How to get the apps
+Each app is released as a zipped download on its own repository’s **Releases** page.  
+No coding required: unzip, double-click the app.
 
-> Each ZIP download includes an **EULA.txt**. By using the app you accept those terms.
+> Note: Each ZIP download includes an End-User License Agreement **EULA.txt**. By using the app you accept those terms.
 
 ## Contact
-
-- Author: Elhoucine Hadden — elhoucine.hadden@physics.uu.se
+Questions or feedback: **elhoucine.hadden@physics.uu.se**
