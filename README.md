@@ -4,6 +4,8 @@
 The suite aims to help plan experiments and explore/process reflectivity data quickly and reliably.
 
 ## Apps in the suite
+- **Ref_VIEW Tree** — fast, intuitive exploration and visualization of NeXus/HDF5 data with automatic previews, ROI tools, colormap control, and multi-frame image inspection.  
+  👉 Download here: https://github.com/ehadden92/Ref_VIEW-Tree/releases
 - **Ref_VIEW Comparator** — compare, process and overlay multiple NR data files with flexible plotting modes.  
   👉 Download here: https://github.com/ehadden92/Ref_VIEW-Comparator/releases
 
@@ -15,3 +17,4 @@ No coding required: unzip, double-click the app.
 
 ## Contact
 Questions or feedback: **elhoucine.hadden@physics.uu.se**
+Ref_VIEW-Tree
